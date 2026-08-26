@@ -1,0 +1,234 @@
+/* --------------------------------------
+   1. Dejinta Guud (Reset & Global Styles)
+----------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fa; /* Midabka dhabarka oo xoogaa cawl khafiif ah */
+    color: #333;
+    padding-bottom: 50px;
+}
+
+/* --------------------------------------
+   2. Qurxinta Qaybta Sare (Header & Nav)
+----------------------------------------- */
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 3px solid #c00000; /* Xariiqda cas ee astaanta u ah */
+    padding: 20px;
+    text-align: center;
+}
+
+.logo {
+    color: #e65100; /* Midabka liinta ah ee DALSOOR */
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Kala fogaanshaha xiriiriyeyaasha */
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.main-nav a:hover, 
+.main-nav a.active {
+    color: #c00000; /* Marka farta la dul saaro ama la joogo */
+}
+
+/* --------------------------------------
+   3. Weelka Isku Haya Kaararka (Grid System)
+----------------------------------------- */
+.news-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    
+    /* Kan ayaa kaararka isku beegaya safaf iyo tiirar */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px; /* Kala fogaanshaha kaararka dhexdooda */
+}
+
+/* --------------------------------------
+   4. Qurxinta Kaadhka (Card Styles)
+----------------------------------------- */
+.news-card {
+    background-color: #ffffff;
+    border-radius: 14px; /* Wareegga geesaha */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06); /* Hooska jilicsan */
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Marka mouse-ka la dul saaro kaadhka wuu yara kacayaa */
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-image img {
+    width: 100%;
+    height: 220px; /* Dherer go'an oo sawirrada simaya */
+    object-fit: cover; /* Inuu sawirku si fiican u buuxiyo booska isagoon daldalmin */
+    display: block;
+}
+
+.card-content {
+    padding: 24px;
+}
+
+.card-title {
+    color: #8b0000; /* Midabka cas ee madowga xiga */
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-transform: capitalize; /* Farta hore oo weynaynaysa */
+}
+
+.card-description {
+    color: #5a5a5a;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-link {
+    color: #c00000;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+    display: inline-block;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.card-link:hover {
+    border-color: #c00000; /* Xariiq hoose oo soo baxaysa marka la taabto */
+  /* --------------------------------------
+   5. Qurxinta Qaybta Hoose (Footer Styles)
+----------------------------------------- */
+.site-footer {
+    background-color: #1a1a1a; /* Midabka dambaska madow ee rasmiga ah */
+    color: #ffffff;
+    padding: 40px 0 20px 0;
+    margin-top: 60px; /* Inuu ka fogaado kaararka sare */
+    font-family: sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-wrap: wrap; /* Inuu u darsamo talefoonada */
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px; /* Ballaca ugu yar ee tiir kasta */
+}
+
+/* Tiirka 1: Logo iyo qoraalka */
+.footer-logo {
+    color: #e65100;
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: #bbb;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Tiirka 2: Ciwaannada iyo Liisaska */
+.footer-section h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #c00000; /* Xariiq cas oo hoos taal ciwaanka */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.footer-section ul a:hover {
+    color: #c00000; /* Isbeddelka midabka marka la dul istaago */
+}
+
+/* Tiirka 3: Baraha bulshada */
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.social-links a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.social-links a:hover {
+    color: #c00000;
+}
+
+/* Qaybta ugu hoosaysa ee xuquuqda */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    font-size: 13px;
+    color: #888;
+}
+
+/* U darsanka shaashadaha yaryar (Mobile responsive) */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-section h3 {
+        display: block;
+        width: max-content;
+        margin: 0 auto 15px auto;
+    }
+}
+}
